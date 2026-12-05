@@ -30,9 +30,9 @@ Hi there, I'm Thomas! I'm passionate about video games and programming, particul
 
 # 📩 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Lorcana World Championship 2026 Live: Standings, Results and Top 8](https://chromasgaming.com/lorcana-world-championship-2026-live-results/)
 - [Riftbound Kai’Sa Deck Guide: The Post-Ban List I’d Play](https://chromasgaming.com/post-ban-kaisa-deck-radiance-meta/)
 - [Prep for AION 2 Season 2: What to Do Before December 16 and What’s Coming](https://chromasgaming.com/aion-2-season-2-prep-checklist/)
 - [Lorcana World Championship 2026: Format, Schedule, and Meta Preview](https://chromasgaming.com/lorcana-world-championship-2026-preview-meta-format/)
 - [Riftbound Post-Ban Meta: Kai’Sa Is One of My Top Legend Picks](https://chromasgaming.com/riftbound-radiance-post-ban-meta-prediction/)
-- [Lorcana EPCOT Festival of the Arts 2027: Figment, Promos &amp; Artists](https://chromasgaming.com/disney-lorcana-epcot-festival-of-the-arts-2027/)
 <!-- BLOG-POST-LIST:END -->
