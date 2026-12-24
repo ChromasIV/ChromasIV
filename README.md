@@ -30,9 +30,9 @@ Hi there, I'm Thomas! I'm passionate about video games and programming, particul
 
 # 📩 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Riftbound Rek’Sai Deck Guide: The Las Vegas Top 4 List](https://chromasgaming.com/riftbound-reksai-deck-guide-las-vegas-top-4/)
 - [DLC Tampa Results: Jared S Wins With Amber/Amethyst Demona](https://chromasgaming.com/lorcana-dlc-tampa-2026-results-top-8/)
 - [Best Riftbound Azir Deck Guide: Demacia League Winner](https://chromasgaming.com/best-riftbound-azir-deck-guide-demacia-league/)
 - [AION 2 Season 2 Patch Notes: Every Class Change and What Matters](https://chromasgaming.com/aion-2-season-2-patch-notes-review-class-changes/)
 - [After Worlds: Amber/Emerald Took Half the Core Top 8](https://chromasgaming.com/after-worlds-amber-emerald-core-top-8/)
-- [Path of Exile 2 1.0 Is Out: What’s New and How to Start Free](https://chromasgaming.com/path-of-exile-2-1-0-release-whats-new-how-to-start/)
 <!-- BLOG-POST-LIST:END -->
