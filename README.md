@@ -30,9 +30,9 @@ Hi there, I'm Thomas! I'm passionate about video games and programming, particul
 
 # 📩 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Lorcana and Riftbound in 2027: 7 Things to Get Excited About](https://chromasgaming.com/lorcana-riftbound-2027-preview/)
 - [Riftbound Nasus Deck Guide: The Mexico City Winning List](https://chromasgaming.com/riftbound-nasus-deck-guide-mexico-city-winning-list/)
 - [Disney Lorcana 2027 Schedule: Every Set and Big Event Through September](https://chromasgaming.com/disney-lorcana-2027-schedule-sets-events/)
 - [Riftbound Rek’Sai Deck Guide: The Las Vegas Top 4 List](https://chromasgaming.com/riftbound-reksai-deck-guide-las-vegas-top-4/)
 - [DLC Tampa Results: Jared S Wins With Amber/Amethyst Demona](https://chromasgaming.com/lorcana-dlc-tampa-2026-results-top-8/)
-- [Best Riftbound Azir Deck Guide: Demacia League Winner](https://chromasgaming.com/best-riftbound-azir-deck-guide-demacia-league/)
 <!-- BLOG-POST-LIST:END -->
